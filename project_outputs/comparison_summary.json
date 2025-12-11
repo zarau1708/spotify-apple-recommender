@@ -1,0 +1,50 @@
+{
+  "apple_style_content_based": {
+    "n_items": 200,
+    "features_used": [
+      "danceability",
+      "energy",
+      "valence",
+      "tempo",
+      "acousticness",
+      "instrumentalness",
+      "liveness"
+    ],
+    "feature_weights": {
+      "danceability": 1.5,
+      "energy": 1.3,
+      "valence": 1.7
+    },
+    "seed_track": "song_1 - artist_8",
+    "popularity_eval": {
+      "avg_recommended_popularity": 48.0,
+      "dataset_avg_popularity": 52.095
+    },
+    "diversity_eval": {
+      "unique_clusters": 3,
+      "top_k": 20,
+      "diversity_ratio": 0.15
+    },
+    "similarity_distribution": {
+      "mean": 0.8083621440811971,
+      "median": 0.8101117032072942,
+      "std": 0.09168724513267486
+    }
+  },
+  "spotify_style_cf": {
+    "n_tracks": 5033,
+    "n_playlists": 61,
+    "example_playlist_id": "5yN1ubILobfZFrjD9PKqpI",
+    "cf_mode": "mf_truncatedsvd",
+    "cv_results": {},
+    "popularity_eval": {
+      "avg_recommended_popularity": 4.15,
+      "dataset_avg_popularity": 1.5744089012517386
+    },
+    "diversity_eval": {
+      "unique_artists": 10,
+      "top_k": 20,
+      "diversity_ratio": 0.5
+    }
+  }
+}
